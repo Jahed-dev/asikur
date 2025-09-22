@@ -1,0 +1,32 @@
+@media (min-width:320px) and (max-width:600px)
+{
+#main .part1 h4{
+    font-size: 24px;
+}
+#main .part1 h1{
+    font-size: 40px;
+   
+}
+#main .part1 p{
+    font-size: 20px;
+}
+#main .part1{
+    padding-bottom: 50px;
+}
+.vr--primary{
+    padding: 10px 20px;
+    margin-right: 12px;
+    font-size:16px ;
+    
+}
+.vr--outline{
+    padding: 10px ;
+    font-size: medium;
+}
+
+#main .part2 .imges{
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+}
+}
